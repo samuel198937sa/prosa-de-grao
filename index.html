@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prosa de Grão — Cafeteria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="./style/estilo.css">
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="./img/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+        <defs>
+            <linearGradient id="star-half-gradient" x1="0" x2="100%" y1="0" y2="0">
+                <stop offset="50%" style="stop-color: var(--brass-light)" />
+                <stop offset="50%" style="stop-color: transparent" />
+            </linearGradient>
+        </defs>
+    </svg>
+    <header>
+        <div class="bar">
+            <a href="#home" class="logo">Prosa<span>de Grão</span></a>
+
+            <input type="checkbox" id="nav-toggle">
+
+            <nav class="navbar">
+                <a href="#home">Início</a>
+                <a href="#about">Sobre</a>
+                <a href="#process">Processo</a>
+                <a href="#menu">Menu</a>
+                <a href="#review">Avaliações</a>
+                <a href="#address">Endereço</a>
+            </nav>
+
+            <div class="actions">
+                <div class="search-wrap">
+                    <img id="search-toggle" width="20" height="20"
+                        src="https://img.icons8.com/ios/50/f3ede2/search--v1.png" alt="buscar" />
+                    <input type="text" id="search-input" placeholder="Buscar no menu..." />
+                </div>
+                <div class="cart-icon">
+                    <img width="20" height="20" src="https://img.icons8.com/ios-glyphs/30/f3ede2/shopping-cart--v1.png"
+                        alt="carrinho" />
+                    <span class="cart-count" id="cart-count">0</span>
+                </div>
+                <label for="nav-toggle" class="hamburger" aria-label="abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+        <svg class="steam" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+            <path d="M40 300 C 10 250, 70 230, 40 180 C 10 130, 70 110, 40 60" />
+            <path d="M100 300 C 70 250, 130 230, 100 180 C 70 130, 130 110, 100 60" />
+            <path d="M160 300 C 130 250, 190 230, 160 180 C 130 130, 190 110, 160 60" />
+        </svg>
+        <div class="hero-content">
+            <span class="eyebrow">Torra artesanal desde 2016</span>
+            <h1>O café que <em>acorda</em> a cidade</h1>
+            <p>
+                Grãos selecionados a dedo, torra lenta em pequenos lotes e uma xícara
+                que carrega a história de quem planta, colhe e serve. Sente, respire
+                o aroma e comece o seu dia com sabor de verdade.
+            </p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn">Ver o Menu</a>
+                <a href="#about" class="btn ghost">Nossa História</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="about" id="about">
+        <h2 class="title">Sobre <em>Nós</em></h2>
+        <p class="subtitle">Da roça à xícara, cada etapa é pensada para preservar o que há de mais nobre no grão.</p>
+        <div class="row">
+            <div class="visual">
+                <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#f3ede2"
+                    stroke-width="2">
+                    <path d="M25 45 h55 v30 a27.5 27.5 0 0 1 -55 0 z" />
+                    <path d="M80 50 h10 a12 12 0 0 1 0 24 h-10" />
+                    <path d="M35 45 c0 -10 6 -10 6 -20" stroke-linecap="round" />
+                    <path d="M50 45 c0 -10 6 -10 6 -20" stroke-linecap="round" />
+                    <path d="M65 45 c0 -10 6 -10 6 -20" stroke-linecap="round" />
+                    <line x1="20" y1="90" x2="90" y2="90" stroke-linecap="round" />
+                </svg>
+            </div>
+            <div class="content">
+                <h3>O que faz nosso café especial</h3>
+                <p>
+                    Trabalhamos diretamente com pequenos produtores locais,
+                    pagando um preço justo e acompanhando tudo
+                    de perto. Isso nos permite escolher lotes
+                    com identidade própria e cheios de personalidade.
+                </p>
+                <p>
+                    Cada grão passa por uma torra lenta, feita em pequenas quantidades,
+                    para revelar doçura e acidez equilibradas.
+                    O resultado é uma xícara que conta uma história —
+                    a nossa e a de quem plantou.
+                </p>
+                <a href="#menu" class="btn">Saiba Mais</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section class="process" id="process">
+        <h2 class="title">Da Semente à <em>Xícara</em></h2>
+        <p class="subtitle">Quatro etapas, o mesmo cuidado do início ao fim.</p>
+        <div class="process-container">
+            <div class="step">
+                <h4>Colheita</h4>
+                <p>Grãos maduros colhidos à mão em pequenas fazendas parceiras.</p>
+            </div>
+            <div class="step">
+                <h4>Torra</h4>
+                <p>Torra lenta em lotes pequenos para realçar aroma e doçura.</p>
+            </div>
+            <div class="step">
+                <h4>Moagem</h4>
+                <p>Moída na hora, na granulometria certa para cada método.</p>
+            </div>
+            <div class="step">
+                <h4>Preparo</h4>
+                <p>Extração cuidadosa, servida fresca direto para sua mesa.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu" id="menu">
+        <h2 class="title">Nosso <em>Menu</em></h2>
+        <p class="subtitle">Clássicos e criações da casa, sempre feitos na hora.</p>
+
+        <div class="box-container">
+            <div class="box">
+                <div class="glyph">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z" />
+                        <path d="M17 9h2a3 3 0 0 1 0 6h-2" />
+                        <path d="M6 3c0 1.5 1.2 1.5 1.2 3" />
+                    </svg>
+                </div>
+                <h3>Café Coado</h3>
+                <p class="desc">Extração lenta em filtro de papel, corpo leve e aroma floral.</p>
+                <div class="price">R$ 15,99 <span>R$ 20,99</span></div>
+                <a href="#" class="btn">Adicionar</a>
+            </div>
+
+            <div class="box">
+                <div class="glyph">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z" />
+                        <path d="M17 9h2a3 3 0 0 1 0 6h-2" />
+                        <path d="M6 3c0 1.5 1.2 1.5 1.2 3" />
+                    </svg>
+                </div>
+                <h3>Espresso Duplo</h3>
+                <p class="desc">Encorpado e intenso, com crema espessa e final amanteigado.</p>
+                <div class="price">R$ 12,99 <span>R$ 16,99</span></div>
+                <a href="#" class="btn">Adicionar</a>
+            </div>
+
+            <div class="box">
+                <div class="glyph">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z" />
+                        <path d="M17 9h2a3 3 0 0 1 0 6h-2" />
+                        <path d="M6 3c0 1.5 1.2 1.5 1.2 3" />
+                    </svg>
+                </div>
+                <h3>Cappuccino Cremoso</h3>
+                <p class="desc">Espresso, leite vaporizado e uma fina camada de espuma.</p>
+                <div class="price">R$ 13,99 <span>R$ 18,99</span></div>
+                <a href="#" class="btn">Adicionar</a>
+            </div>
+
+            <div class="box">
+                <div class="glyph">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M4 10h16l-1.5 9a2 2 0 0 1-2 1.7H7.5a2 2 0 0 1-2-1.7z" />
+                        <path d="M8 10V6a4 4 0 0 1 8 0v4" />
+                    </svg>
+                </div>
+                <h3>Cold Brew</h3>
+                <p class="desc">Infusão a frio por 18h, suave, adocicado e refrescante.</p>
+                <div class="price">R$ 11,99 <span>R$ 15,99</span></div>
+                <a href="#" class="btn">Adicionar</a>
+            </div>
+
+            <div class="box">
+                <div class="glyph">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z" />
+                        <path d="M17 9h2a3 3 0 0 1 0 6h-2" />
+                        <path d="M6 3c0 1.5 1.2 1.5 1.2 3" />
+                    </svg>
+                </div>
+                <h3>Mocha Artesanal</h3>
+                <p class="desc">Espresso, chocolate meio amargo derretido e chantili leve.</p>
+                <div class="price">R$ 14,99 <span>R$ 19,99</span></div>
+                <a href="#" class="btn">Adicionar</a>
+            </div>
+
+            <div class="box">
+                <div class="glyph">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z" />
+                        <path d="M17 9h2a3 3 0 0 1 0 6h-2" />
+                        <path d="M6 3c0 1.5 1.2 1.5 1.2 3" />
+                    </svg>
+                </div>
+                <h3>Macchiato de Caramelo</h3>
+                <p class="desc">Espresso marcado com leite e um fio generoso de caramelo.</p>
+                <div class="price">R$ 11,20 <span>R$ 15,99</span></div>
+                <a href="#" class="btn">Adicionar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AVALIAÇÕES -->
+    <section class="review" id="review">
+        <h2 class="title">Nossos <em>Clientes</em></h2>
+        <p class="subtitle">O que quem já provou tem a dizer.</p>
+        <div class="box-container">
+            <div class="box">
+                <span class="quote-mark">“</span>
+                <p>
+                    O cold brew daqui virou parte da minha rotina. Sabor equilibrado e
+                    atendimento sempre gentil, mesmo nos horários mais cheios.
+                </p>
+                <div class="person">
+                    <div class="avatar">JS</div>
+                    <div class="person-info">
+                        <h3>João da Silva</h3>
+                        <div class="stars" role="img" aria-label="Avaliação: 5 de 5 estrelas">
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="quote-mark">“</span>
+                <p>
+                    Ambiente aconchegante e o cappuccino é sempre no ponto certo. Já
+                    virou meu lugar favorito para trabalhar aos sábados de manhã.
+                </p>
+                <div class="person">
+                    <div class="avatar">ML</div>
+                    <div class="person-info">
+                        <h3>Maria do Lima</h3>
+                        <div class="stars" role="img" aria-label="Avaliação: 4 de 5 estrelas">
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--empty" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="quote-mark">“</span>
+                <p>
+                    O macchiato de caramelo é sensacional e o preço é justo. Recomendo
+                    demais para quem gosta de um café diferente do comum.
+                </p>
+                <div class="person">
+                    <div class="avatar">AM</div>
+                    <div class="person-info">
+                        <h3>Aline Mori</h3>
+                        <div class="stars" role="img" aria-label="Avaliação: 4.5 de 5 estrelas">
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--full" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                            <svg class="star star--half" viewBox="0 0 24 24"><path d="M12 .587l3.668 7.568L24 9.75l-6 5.847L19.335 24 12 19.897 4.665 24 6 15.597 0 9.75l8.332-1.595z" /></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ENDEREÇO -->
+    <section class="address" id="address">
+        <h2 class="title">Nosso <em>Endereço</em></h2>
+        <p class="subtitle">Passe para tomar um café ou fazer aquela reunião de trabalho.</p>
+        <div class="map-wrap">
+            <iframe
+                src="https://www.google.com/maps?q=Rua+das+Torrefa%C3%A7%C3%B5es%2C+120%2C+Centro%2C+Rio+de+Janeiro+-+RJ&output=embed"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="info">
+            <div><strong>Endereço</strong>Rua das Torrefações, 120 — Centro</div>
+            <div><strong>Horário</strong>Seg a Sáb, 7h às 20h</div>
+            <div><strong>Contato</strong>(21) 4000-0000</div>
+        </div>
+    </section>
+
+    <section class="footer">
+        <a href="#home" class="logo">Prosa<span>de Grão</span></a>
+        <div class="share">
+            <img width="18" height="18" src="https://img.icons8.com/ios-filled/50/f3ede2/instagram-new.png"
+                alt="instagram" />
+            <img width="18" height="18" src="https://img.icons8.com/ios-filled/50/f3ede2/facebook-new.png"
+                alt="facebook" />
+            <img width="18" height="18" src="https://img.icons8.com/ios-filled/50/f3ede2/twitterx.png" alt="twitter" />
+        </div>
+        <p class="copy">&copy; 2026 Prosa de Grão. Todos os direitos reservados.</p>
+    </section>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
